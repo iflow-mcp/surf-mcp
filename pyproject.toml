@@ -1,5 +1,5 @@
 [project]
-name = "surf-mcp"
+name = "iflow-mcp_surf-mcp"
 version = "0.1.0"
 description = "MCP surf project"
 readme = "README.md"
